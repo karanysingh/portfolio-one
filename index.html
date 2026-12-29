@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karan Yuvraj Singh, software engineer</title>
+<meta name="description" content="Karan Yuvraj Singh builds evaluation and tracing systems for AI agents in production, and the backends underneath them. Based in Bengaluru, India.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Karan Yuvraj Singh, software engineer">
+<meta property="og:description" content="Evaluation and tracing systems for AI agents in production, and the backends underneath them.">
+<meta property="og:url" content="https://karanysingh.github.io/portfolio-one/">
+<meta name="theme-color" content="#d9dcda">
+<link rel="canonical" href="https://karanysingh.github.io/portfolio-one/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil:opsz,wght@10..72,800&family=Hanken+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+
+<header class="hero">
+  <h1 class="name"><span>Karan</span> <span>Yuvraj</span> <span>Singh</span></h1>
+
+  <div class="facade">
+    <div class="portrait"><img src="assets/karan.png" width="403" height="382" alt="Karan, wearing a pink turban and a black winter jacket"></div>
+    <i class="pane pane-blue"></i><i class="pane pane-rose"></i>
+  </div>
+
+  <div class="intro">
+    <p class="lead">I build evaluation and tracing systems for AI agents in production, and the backends underneath them.</p>
+    <p>I’m a software engineer at OneByZero in Bengaluru. The question I keep coming back to is how far an automated judge can be trusted.</p>
+    <nav class="links" aria-label="Contact and profiles">
+      <a href="mailto:karan124d@gmail.com">Email</a>
+      <a href="https://github.com/karanysingh">GitHub</a>
+      <a href="https://www.linkedin.com/in/karanysingh">LinkedIn</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="work" aria-labelledby="work-h">
+  <div class="head">
+    <h2 id="work-h">Work</h2>
+    <p>My career as a trace, newest first. Open a span for the details.</p>
+  </div>
+
+  <div class="trace" id="trace">
+    <div class="axis" aria-hidden="true">
+      <div class="ticks">
+        <span style="--m:0">2019</span><span style="--m:12">2020</span><span style="--m:24">2021</span><span style="--m:36">2022</span><span style="--m:48">2023</span><span style="--m:60">2024</span><span style="--m:72">2025</span><span style="--m:84">2026</span>
+      </div>
+    </div>
+
+    <details name="trace" open>
+      <summary>
+        <span class="who"><b>OneByZero</b><span>Software Engineer, Agentic AI</span></span>
+        <span class="when">Mar 2026 – now</span>
+        <span class="track" aria-hidden="true"><i class="bar rose live" style="--s:86;--e:var(--t)"></i></span>
+      </summary>
+      <div class="detail">
+        <ul>
+          <li>Delivered a GenAI platform for a Singapore bank: routing across model providers, prompt versioning, guardrails, and an agent workflow builder with MCP tool integrations.</li>
+          <li>Designed evaluation frameworks that score answer quality, safety and cost across providers, using LLM-as-judge scoring, agentic test harnesses and regression runs.</li>
+          <li>Built the LLM tracing pipeline on Langfuse, covering agent turns, latency and token use. Rewrote its ClickHouse queries and cut query cost and memory use by <strong>90%</strong>.</li>
+          <li>Sped up the Kafka collector pipeline that feeds it.</li>
+        </ul>
+        <p class="stack">Python, Langfuse, ClickHouse, Kafka (MSK), MCP</p>
+      </div>
+    </details>
+
+    <details name="trace">
+      <summary>
+        <span class="who"><b>Clarisights</b><span>Software Engineer</span></span>
+        <span class="when">Apr 2025 – Feb 2026</span>
+        <span class="track" aria-hidden="true"><i class="bar blue" style="--s:75;--e:86"></i></span>
+      </summary>
+      <div class="detail">
+        <ul>
+          <li>Architected ETL pipelines for Amazon DSP and MediaGo that process and normalize <strong>10M+ records</strong> across scheduled and backfill runs.</li>
+          <li>Made more than five ad platform integrations, including Google Ads, Facebook and TikTok, recover from failures with retries, rate limiting and better auth handling.</li>
+          <li>Built consistency checks and stale-data detection for multi-tenant reporting, bringing data freshness to <strong>99%</strong>.</li>
+        </ul>
+        <p class="stack">Ruby, ETL, SQL</p>
+      </div>
+    </details>
+
+    <details name="trace">
+      <summary>
+        <span class="who"><b>Trademarkia</b><span>Software Developer, then Frontend Engineering Lead</span></span>
+        <span class="when">Jan 2023 – Mar 2025</span>
+        <span class="track" aria-hidden="true"><i class="bar yellow" style="--s:48;--e:68"></i><i class="bar amber" style="--s:68;--e:75"></i></span>
+      </summary>
+      <div class="detail">
+        <ul>
+          <li>Led frontend architecture, code reviews and mentoring from September 2024.</li>
+          <li>Architected a contacts system that turns <strong>95M+ USPTO trademark records</strong> into unified client profiles.</li>
+          <li>Built an e-signing platform end to end, replacing a third-party service in production.</li>
+          <li>Set up server-side rendering and sitemap generation for <strong>30M+ pages</strong>.</li>
+        </ul>
+        <p class="stack">React, Next.js, TypeScript, Python</p>
+      </div>
+    </details>
+
+    <details name="trace">
+      <summary>
+        <span class="who"><b>Centre of Advanced Data Science</b><span>Research Intern, VIT Chennai</span></span>
+        <span class="when">Jun – Jul 2021</span>
+        <span class="track" aria-hidden="true"><i class="bar green" style="--s:29;--e:31"></i></span>
+      </summary>
+      <div class="detail">
+        <ul>
+          <li>Surveyed continual learning and catastrophic forgetting: why a network loses old skills when it learns new ones.</li>
+          <li>Implemented the Learning without Forgetting algorithm.</li>
+        </ul>
+        <p class="stack">PyTorch, Keras, Avalanche</p>
+      </div>
+    </details>
+
+    <details name="trace">
+      <summary>
+        <span class="who"><b>Vellore Institute of Technology</b><span>B.Tech, Electronics and Computer Engineering</span></span>
+        <span class="when">Apr 2019 – Jul 2023</span>
+        <span class="track" aria-hidden="true"><i class="bar ink" style="--s:3;--e:55"></i></span>
+      </summary>
+      <div class="detail">
+        <ul>
+          <li>Graduated from the Chennai campus with a CGPA of 8.23.</li>
+          <li>Captained Technocrats Robotics, the college robotics team.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+</section>
+
+<section id="projects" aria-labelledby="projects-h">
+  <div class="head">
+    <h2 id="projects-h">Side projects</h2>
+  </div>
+
+  <article class="project">
+    <div class="agent">
+      <p class="blue"><span>I text it on</span><b>Telegram</b></p>
+      <p class="ink"><span>It runs on</span><b>OpenClaw, on Linux</b></p>
+      <p class="rose"><span>It thinks with</span><b>Claude, or a local Qwen</b></p>
+      <p class="yellow"><b>7am email digest</b></p>
+      <p><b>Todos and food log</b></p>
+      <p><b>Music on my speakers</b></p>
+      <p><b>Grocery prices</b><span>Compared across Blinkit, Zepto and Swiggy</span></p>
+      <p class="green"><b>Life Dashboard</b><span>Fitness, daily wins, reading list and spending</span></p>
+    </div>
+    <div>
+      <h3>My own AI agent</h3>
+      <p>An assistant that lives on a Linux laptop and handles my daily tasks. I text it more than I text anyone on social media.</p>
+      <p>You can’t search Instagram like the web, so I built a scroller that finds things like high-protein recipes. I can also send it reels, and it saves and summarizes them.</p>
+      <p>If something breaks twice, I write a skill so it doesn’t break a third time. It has more than 30 so far.</p>
+      <p class="stack">OpenClaw, Claude, Qwen, Telegram, FastAPI, React</p>
+    </div>
+  </article>
+
+  <article class="project flip">
+    <a class="shot" href="https://karanysingh.github.io/chandigarh-drive/" tabindex="-1" aria-hidden="true"><img src="assets/chandigarh-drive.jpg" width="960" height="570" loading="lazy" alt=""></a>
+    <div>
+      <h3>Chandigarh Drive</h3>
+      <p>A driving game set in a half-scale Chandigarh that runs in the browser. There’s no race and no timer. Drive around Sectors 1 to 19, walk through the Rock Garden, or take a pedal boat out on Sukhna Lake.</p>
+      <p class="stack">JavaScript, Three.js</p>
+      <p class="links"><a href="https://karanysingh.github.io/chandigarh-drive/">Play it</a> <a href="https://github.com/karanysingh/chandigarh-drive">Source</a></p>
+    </div>
+  </article>
+
+  <article class="project">
+    <a class="shot" href="https://github.com/karanysingh/galaxy-watch-bridge" tabindex="-1" aria-hidden="true"><img src="assets/watch-bridge.jpg" width="1400" height="731" loading="lazy" alt=""></a>
+    <div>
+      <h3>Galaxy Watch Bridge</h3>
+      <p>Makes a Samsung Galaxy Watch 5 work with an iPhone, a pairing Samsung doesn’t support. Two small apps talk directly over Bluetooth LE, with no cloud in between.</p>
+      <p>Media controls, find my phone and calendar work today. I’m still testing notifications and Apple Health sync.</p>
+      <p class="stack">Kotlin, Compose for Wear OS, SwiftUI, Core Bluetooth</p>
+      <p class="links"><a href="https://github.com/karanysingh/galaxy-watch-bridge">Source</a></p>
+    </div>
+  </article>
+
+  <ul class="earlier">
+    <li><h3>QEats</h3><p>Food ordering backend in Java and Spring Boot, with Redis caching to speed up restaurant search. Built with Crio.do, 2025.</p></li>
+    <li><h3><a href="https://github.com/karanysingh/BluetoothMecanumWheelBot">Mecanum wheel bot</a></h3><p>An Arduino robot that can move in any direction, driven from an Android app over Bluetooth.</p></li>
+    <li><h3><a href="https://github.com/karanysingh/audio-stenography-flask">Audio steganography</a></h3><p>A Flask API that hides a text message inside an audio file and reads it back. Built with two classmates.</p></li>
+  </ul>
+</section>
+
+<section id="skills" aria-labelledby="skills-h">
+  <div class="head"><h2 id="skills-h">Tools I use</h2></div>
+  <dl class="skills">
+    <div><dt>Languages</dt><dd>Python, Java, Go, TypeScript, JavaScript, Ruby, SQL</dd></div>
+    <div><dt>LLMs and agents</dt><dd>LLM-as-judge, agentic evaluation, LangGraph, MCP, RAG, guardrails, Langfuse, model routing</dd></div>
+    <div><dt>Backend</dt><dd>Spring Boot, FastAPI, REST, gRPC, microservices, role-based access</dd></div>
+    <div><dt>Data</dt><dd>Kafka, ClickHouse, PostgreSQL, MongoDB, Redis</dd></div>
+    <div><dt>Frontend</dt><dd>React, Next.js</dd></div>
+    <div><dt>Cloud</dt><dd>AWS, Docker, Kubernetes, ArgoCD. AWS Certified Developer Associate</dd></div>
+  </dl>
+</section>
+</main>
+
+<footer id="contact">
+  <h2>Say hello</h2>
+  <a class="mail" href="mailto:karan124d@gmail.com">karan124d@gmail.com</a>
+  <p class="links"><a href="https://github.com/karanysingh">GitHub</a> <a href="https://www.linkedin.com/in/karanysingh">LinkedIn</a></p>
+</footer>
+
+<script>
+// Keep the time axis running to the current month, so the open span keeps growing.
+(function () {
+  var d = new Date(), t = (d.getFullYear() - 2019) * 12 + d.getMonth() + 1;
+  if (t <= 96) return;
+  document.getElementById('trace').style.setProperty('--t', t);
+  var ticks = document.querySelector('.ticks');
+  for (var y = 2027; (y - 2019) * 12 < t - 5; y++) {
+    var s = document.createElement('span');
+    s.textContent = y;
+    s.style.setProperty('--m', (y - 2019) * 12);
+    ticks.appendChild(s);
+  }
+})();
+</script>
+</body>
+</html>
